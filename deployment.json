@@ -1,0 +1,8 @@
+{
+  "network": "moonbase-alpha",
+  "limitOrderProtocol": "0x4424cB04FE730C39DC2b8236e39F6352D82444b3",
+  "escrowFactory": "0x7A9D5848200885718D40D47DaE5DEA2FC930cdF8",
+  "mockTokenA": "0x0B29B0A665E8Eef9fb8B621241fa4F19385519e7",
+  "mockTokenB": "0x991979bCf617CF8C1a78ee2Eb782769B8b77253a",
+  "deployer": "0xaBfa2B2C6817aFC6E0E0Bde4366D0270eAde1092"
+}

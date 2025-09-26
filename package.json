@@ -1,0 +1,46 @@
+{
+  "name": "fusion-polkadot-extension",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:coverage": "hardhat coverage",
+    "deploy:moonbase": "hardhat run scripts/deployOnMoonbase.js --network moonbase",
+    "deploy:moonbeam": "hardhat run scripts/deployOnMoonbase.js --network moonbeam",
+    "relay:demo": "ts-node relay/relay.ts",
+    "relay:start": "ts-node relay/server.ts",
+    "verify": "hardhat verify",
+    "clean": "hardhat clean"
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "description": "1inch Fusion+ Protocol implementation for Moonbeam/Moonbase Alpha",
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3",
+    "@openzeppelin/contracts-upgradeable": "^4.9.3",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.15.0",
+    "hardhat": "^2.22.10",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "axios": "^1.5.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@nomicfoundation/hardhat-ignition-ethers": "^0.15.0",
+    "@openzeppelin/hardhat-upgrades": "^3.2.1",
+    "@typechain/ethers-v6": "^0.5.1",
+    "@typechain/hardhat": "^9.1.0",
+    "@types/node": "^20.8.0",
+    "@types/express": "^4.17.17",
+    "@types/cors": "^2.8.14",
+    "typescript": "^5.2.2",
+    "ts-node": "^10.9.1",
+    "chai": "^4.3.8",
+    "mocha": "^10.2.0",
+    "solidity-coverage": "^0.8.5",
+    "prettier": "^3.0.3",
+    "prettier-plugin-solidity": "^1.1.3"
+  }
+}
